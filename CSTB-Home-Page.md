@@ -5,4 +5,4 @@
 
 Download Latest release Here:
 
-https://github.com/Sixxgunz/ConanServerToolbox/blob/master/ConanServerToolBox.rar
+https://github.com/Sixxgunz/ConanServerToolbox/blob/master/CSTB_Version_1.2.0_.rar
